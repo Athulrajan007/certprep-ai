@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+/* Markdown-style prose for streamed prediction text */
+.prose-prediction h2 {
+  @apply text-lg font-semibold text-gray-900 mt-6 mb-2;
+}
+.prose-prediction p {
+  @apply text-gray-700 mb-3 leading-relaxed;
+}
+.prose-prediction ul {
+  @apply list-disc list-inside space-y-1 mb-3 text-gray-700;
+}
+.prose-prediction li {
+  @apply leading-relaxed;
+}
+.prose-prediction strong {
+  @apply font-semibold text-gray-900;
+}
